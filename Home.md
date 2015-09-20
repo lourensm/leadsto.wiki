@@ -7,7 +7,9 @@ On my home system, $ make nsis
 creates an installer that works on windows 7.
 
 # SETUP WINDOWS
-1. Install cygwin on your PC. I used CYGWIN_NT-6.1-WOW64 1.7.25(0.270/5/3) 2013-08-31 20:39 i686 Cywin. Need more than minimum set of packages, a.o. for "make".
+1. Install cygwin on your PC. I used  
+     CYGWIN_NT-6.1-WOW64 1.7.25(0.270/5/3) 2013-08-31 20:39 i686 Cywin.  
+     You need more than the minimum set of packages cygwin installs, a.o. for "make".
 * Install NSIS. I have MakeNSIS v2.46
 * Install swi-prolog. I have version 6.4.1
 * In cygwin, in the leadsto directory, type  
