@@ -3,8 +3,9 @@ The leadsto repository contains the sources of the leadsto/ttlchecker software.
 
 # STATUS
 Initial set of files pushed to github on september 20, 2015.
-On my home system, $ make nsis
+On my home Windows system, $ make nsis
 creates an installer that works on windows 7.
+On my home Mac Os X system $ make instpl creates darwin.tgz that works on my own home system.
 
 # SETUP WINDOWS
 1. Install cygwin on your PC. I used  
@@ -15,10 +16,15 @@ creates an installer that works on windows 7.
 * In cygwin, in the leadsto directory, type  
    $ make nsis
 
+# SETUP Mac OS X
+1.I worked with SWI-Prolog version 7.3.6 for x86_64-darwin14.5.0.
+* $ cd leadsto;make inspl
+* extract or have a client extract darwin.tgz
+* Make sure environment variable $SWIPL points to the SWI-Prolog executable.
+* Run extracteddir/lt/bin/{leadsto, ttlchecker,...} 
 
 # TODO
 1. Test whether Linux setup works.
-2. Installation procedure for mac os x
-3. Possibly push latest install_leadsto.exe as compiled by me.
+* Possibly push latest install_leadsto.exe, darwin.tgz as compiled by me.
 
 
