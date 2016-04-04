@@ -23,6 +23,8 @@ On my home Mac Os X system $ make instpl creates darwin.tgz that works on my own
 * Make sure environment variable $SWIPL points to the SWI-Prolog executable.
 * Run extracteddir/lt/bin/{leadsto, ttlchecker,...} 
 
+The procedure still works Aprl 2016.
+
 # TODO
 1. Test whether Linux setup works.
 * Possibly push latest install_leadsto.exe, darwin.tgz as compiled by me.
